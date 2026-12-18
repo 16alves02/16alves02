@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/16alves02/16alves02/main/assets/developer-banner.svg" alt="Leonardo Alves — Web Developer" width="100%">
+  <img src="https://raw.githubusercontent.com/16alves02/16alves02/main/assets/developer-banner.svg" alt="Leonardo Alves - Web Developer" width="100%">
 </p>
 
 # Leonardo Alves
@@ -10,7 +10,13 @@
 
 I build web applications and software projects, with a focus on JavaScript, TypeScript, React, PHP, APIs and relational databases. I am currently studying for a CTeSP in Software Development at Escola Superior Aveiro Norte, University of Aveiro (2025–2027).
 
-Based in Oliveira de Azeméis, Portugal. Available for a 680-hour curricular internship starting February 2027. For on-site placements, I prefer locations within a 25 km commute. Aveiro, Porto and Coimbra may be considered where practical travel or attendance arrangements are feasible. Hybrid or remote arrangements are only possible in duly justified exceptional cases agreed under University of Aveiro regulations. Also interested in suitable junior development opportunities.
+Based in Oliveira de Azeméis, Portugal. Available for a 680-hour curricular internship starting February 2027, in Oliveira de Azeméis, Aveiro, Porto or Coimbra, on-site or hybrid. Also interested in suitable junior development opportunities.
+
+## How I work
+
+- I build small, real things end to end and label their status honestly: prototype, demo, academic work or production-ready are never blurred.
+- Each project README explains the problem, the decisions taken and how to run it, with a live link when one exists.
+- Security and privacy are part of the build, not an afterthought: secrets stay server-side, demo payments accept test cards only, and project claims match what the code actually does.
 
 ## Technical focus
 
@@ -26,7 +32,7 @@ My experience varies by technology; each project lists the stack and implementat
 | Project | Overview | Technologies |
 | --- | --- | --- |
 | **[RunLattice](https://github.com/16alves02/RunLattice)** · [case study](https://16alves02.pages.dev/projects/runlattice.html) | Workflow automation prototype with authenticated workspaces, a visual editor, background execution, integrations, signed webhooks and scheduled triggers. AI-generated workflow plans remain review-only drafts. Early-stage project; not production-ready. | Next.js, React, TypeScript, PostgreSQL, Prisma, Redis, BullMQ |
-| **[CUTTING CREW](https://github.com/16alves02/cutting-crew)** · [demo prototype](https://cutting-crew-demo-16alves02.vercel.app) | Website project for a barbershop in Cucujães, with service information, gallery, team and booking links to Fresha. The linked demo is a prototype, not the official published website. | React, TypeScript, Vite |
+| **[CUTTING CREW](https://github.com/16alves02/cutting-crew)** · [demo prototype](https://cutting-crew-16alves02-demo.vercel.app) | Website project for a barbershop in Cucujães, with service information, gallery, team and booking links to Fresha. The linked demo is a prototype, not the official published website. | React, TypeScript, Vite |
 | **[HOOP](https://github.com/16alves02/hoop)** · [live demo](https://hoop-16alves02.netlify.app) | Academic basketball-store frontend with product discovery, filters, favourites, cart and a simulated checkout. Authentication and payments are demonstrations only. | React, TypeScript, Vite |
 | **RAW.** · [web app](https://raw-16alves02.vercel.app) · [itch.io](https://alv16studios.itch.io/raw-conversation-game) | Card-based social game with three modes, 27 decks and six languages. The web edition is a PWA; source code is private. | React, JavaScript, Vite, Tailwind CSS, PWA |
 | **MRDR.** · [case study](https://16alves02.pages.dev/projects/mrdr.html) · [web preview](https://mrdr-16alves02.vercel.app) | Original crime-deduction game built around procedural cases, evidence, suspects and connected clues. The functional version is complete; native store releases remain pending. | React, TypeScript, Vite, Capacitor |
@@ -34,9 +40,9 @@ My experience varies by technology; each project lists the stack and implementat
 
 ## More projects
 
-- **[Todo App](https://github.com/16alves02/todo-app)** — Browser-based task manager with filters, keyboard support and local storage. HTML, CSS and JavaScript.
-- **[ArraySorting](https://github.com/16alves02/ArraySorting)** — C console application demonstrating Selection, Insertion, Bubble and Bogo Sort, with automated tests.
-- **[Two of Hearts](https://github.com/16alves02/two-of-hearts-portuguese-folk-art)** — Vector playing-card illustration inspired by Minho folk art.
+- **[Todo App](https://github.com/16alves02/todo-app)** - Browser-based task manager with filters, keyboard support and local storage. HTML, CSS and JavaScript.
+- **[ArraySorting](https://github.com/16alves02/ArraySorting)** - C console application demonstrating Selection, Insertion, Bubble and Bogo Sort, with automated tests.
+- **[Two of Hearts](https://github.com/16alves02/two-of-hearts-portuguese-folk-art)** - Vector playing-card illustration inspired by Minho folk art.
 
 ## Experience
 
@@ -49,8 +55,8 @@ My experience varies by technology; each project lists the stack and implementat
 
 ## Education
 
-- **CTeSP in Software Development** — Escola Superior Aveiro Norte, University of Aveiro (2025–2027)
-- **Professional Course in IT Systems Management and Programming** — Escola Secundária Dr. Serafim Leite (2020–2023)
+- **CTeSP in Software Development** - Escola Superior Aveiro Norte, University of Aveiro (2025–2027)
+- **Professional Course in IT Systems Management and Programming** - Escola Secundária Dr. Serafim Leite (2020–2023)
 
 ---
 
