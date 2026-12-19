@@ -10,7 +10,7 @@
 
 I build web applications and software projects, with a focus on JavaScript, TypeScript, React, PHP, APIs and relational databases. I am currently studying for a CTeSP in Software Development at Escola Superior Aveiro Norte, University of Aveiro (2025–2027).
 
-Based in Oliveira de Azeméis, Portugal. Available for a 680-hour curricular internship starting February 2027, in Oliveira de Azeméis, Aveiro, Porto or Coimbra, on-site or hybrid. Also interested in suitable junior development opportunities.
+Based in Oliveira de Azeméis, Portugal. Available for a 680-hour curricular internship starting February 2027. On-site only in Oliveira de Azeméis and surroundings within 15 km; Aveiro, Porto and Coimbra only hybrid or remote. Also interested in suitable junior development opportunities.
 
 ## How I work
 
