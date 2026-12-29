@@ -20,10 +20,10 @@ Based in Oliveira de Azeméis, Portugal. Available for a 680-hour curricular int
 
 ## Technical focus
 
-- **Frontend:** JavaScript, TypeScript, React, Next.js, HTML, CSS and Vite
-- **Backend:** PHP, REST APIs and server-side application logic
-- **Databases:** MySQL, MariaDB and PostgreSQL
-- **Tools:** Git, GitHub, Docker, Prisma, Redis and BullMQ
+- **Frontend:** JavaScript, TypeScript, React, HTML, CSS and Vite
+- **Backend:** PHP, Kotlin, REST APIs and server-side application logic
+- **Databases:** MySQL and MariaDB
+- **Tools:** Git, GitHub, Vite and Capacitor
 
 My experience varies by technology; each project lists the stack and implementation status that apply to it.
 
@@ -32,13 +32,17 @@ My experience varies by technology; each project lists the stack and implementat
 | Project | Overview | Technologies |
 | --- | --- | --- |
 | **[HOOP](https://github.com/16alves02/hoop)** · [live demo](https://hoop-16alves02.netlify.app) | Academic basketball-store frontend with product discovery, filters, favourites, cart and a simulated checkout. Authentication and payments are demonstrations only. | React, TypeScript, Vite |
-| **RAW.** · [web app](https://raw-16alves02.vercel.app) | Card-based social game in six languages, with 200 published cards per language in production. The web edition is a PWA; source code is private. | React, JavaScript, Vite, Tailwind CSS, PWA |
-| **MRDR.** · [case study](https://16alves02.pages.dev/projects/mrdr.html) · [web preview](https://mrdr-16alves02.vercel.app) | Original crime-deduction game built around procedural cases, evidence, suspects and connected clues. Capacitor 9.2.0 is on master (merged 2026-12-19 and tested by Leonardo); native store releases remain pending. | React, TypeScript, Vite, Capacitor |
+| **RAW.** · [web app](https://raw-16alves02.vercel.app) | Card-based social game with themed decks in six languages. The web edition is a PWA; source code is private. | React, JavaScript, Vite, Tailwind CSS, PWA |
+| **MRDR.** · [case study](https://16alves02.pages.dev/projects/mrdr.html) · [web preview](https://mrdr-16alves02.vercel.app) | Original crime-deduction game with 20 cases across the Portuguese districts and autonomous regions, built around evidence, suspects and connected clues. A public web preview is live; native store releases remain pending. | React, TypeScript, Vite, Capacitor |
 | **SaborGest** · [case study](https://16alves02.pages.dev/projects/saborgest.html) | Academic management-system project for small food businesses, covering staff, shifts, attendance and stock. In development; source code is private. | PHP, MySQL/MariaDB, REST API, Kotlin |
 
 ## More projects
 
-- **[Todo App](https://github.com/16alves02/todo-app)** - Browser-based task manager with filters, keyboard support and local storage. HTML, CSS and JavaScript.
+- **[Painel Meteo](https://github.com/16alves02/painel-meteo)** · [live demo](https://painel-meteo-16alves02.vercel.app) - Weather panel in European Portuguese and English, with Open-Meteo data. React, TypeScript and Vite.
+- **[Conversor de Moeda](https://github.com/16alves02/conversor-moeda)** · [live demo](https://conversor-moeda-16alves02.vercel.app) - Currency converter on European Central Bank reference rates via Frankfurter. React, TypeScript and Vite.
+- **[Gerador de Palavras-Passe](https://github.com/16alves02/gerador-palavras-passe)** · [live demo](https://gerador-palavras-passe-16alves02.vercel.app) - Password generator that runs entirely in the browser with cryptographic randomness. React, TypeScript and Vite.
+- **[Temporizador de Estudo](https://github.com/16alves02/temporizador-estudo)** · [live demo](https://temporizador-estudo-16alves02.vercel.app) - Pomodoro study timer with local session statistics. React, TypeScript and Vite.
+- **[Todo App](https://github.com/16alves02/todo-app)** · [live demo](https://todo-app-16alves02.vercel.app) - Browser-based task manager with filters, keyboard support and local storage. HTML, CSS and JavaScript.
 - **[ArraySorting](https://github.com/16alves02/ArraySorting)** - C console application demonstrating Selection, Insertion, Bubble and Bogo Sort, with automated tests.
 - **[Two of Hearts](https://github.com/16alves02/two-of-hearts-portuguese-folk-art)** - Vector playing-card illustration inspired by Minho folk art.
 
